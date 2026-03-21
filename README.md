@@ -15,7 +15,7 @@ Built with Python, Streamlit, and OpenAI's GPT-4o-mini.
 
 ---
 
-## ✨ Features
+## ✨ Features   
 
 ### 📋 Core Project Management
 - Create and manage multiple projects
